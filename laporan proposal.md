@@ -57,6 +57,7 @@ Kami melakukan pengujian pada 30 data bilangan yang diurutkan secara menaik. Set
 
 ### Grafik (gambar)
 
+![Grafik perbandingan waktu eksekusi](https://github.com/fz105386-jpg/perbandingan-algoritma/blob/be2da8352951b16d390df8853e69c3b05b5693ad/grafik.jpeg)
 
 
 Grafik menunjukkan bahwa *Bubble Sort* membutuhkan waktu paling lama (20 mikrodetik), disusul *Selection Sort* (14 mikrodetik), dan *Insertion Sort* paling singkat (12 mikrodetik). Dapat disimpulkan bahwa *Insertion Sort* bekerja paling cepat pada dataset ini.
